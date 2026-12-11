@@ -1,5 +1,7 @@
 ---
+layout: project
 title: "Compliant Is Not the Same as Safe: Engineering Ethics and the Boeing 737 MAX"
+image: /assets/images/boeing crash.jpg
 ---
 
 # Compliant Is Not the Same as Safe: Engineering Ethics and the Boeing 737 MAX
