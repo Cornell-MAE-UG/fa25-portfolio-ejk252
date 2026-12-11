@@ -1,12 +1,10 @@
 ---
 layout: project
-title: "Compliant Is Not the Same as Safe: Engineering Ethics and the Boeing 737 MAX"
+title: "Compliant Is Not the Same as Safe: The Boeing 737 MAX"
+description: Engineering Ethics Analysis
+technologies: [Luegenbiehl Framework, ASME Code of Ethics]
 image: /assets/images/boeing crash.jpg
 ---
-
-# Compliant Is Not the Same as Safe: Engineering Ethics and the Boeing 737 MAX
-
-Ethan Kim
 
 The Boeing 737 MAX shows that an aircraft can pass certification and still expose people to a danger they cannot see or control. Two crashes, Lion Air Flight 610 in October 2018 and Ethiopian Airlines Flight 302 in March 2019, killed 346 people [\[1\]](#references). As a mechanical and aerospace engineering student, I use the Luegenbiehl framework to ask what the people with authority over this design should have done.
 
