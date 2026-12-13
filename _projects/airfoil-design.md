@@ -1,6 +1,6 @@
 ---
 layout: project
-title: Airfoil Design
+title: Wind Turbine Blade Design
 description: Wind Turbine Blade Design (MAE 4272)
 technologies: [Autodesk Fusion, Microsoft Excel]
 image: /assets/images/airfoil-final-blade-cad.png
