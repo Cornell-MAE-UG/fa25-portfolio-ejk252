@@ -43,5 +43,3 @@ The power-maximizing tip speed ratio was about 4.3, well below the design value 
 My Contribution
 
 I helped develop the blade design changes between our first and final designs, explained the experimental protocol, and analyzed and presented the power curves.
-
-**Technologies Used:** Autodesk Fusion, Microsoft Excel, Ansys
