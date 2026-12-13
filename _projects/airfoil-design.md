@@ -41,6 +41,7 @@ At 5.1 m/s, our blade produced 0.99 W at 1187 RPM, which is 144% more than Lab 4
 The power-maximizing tip speed ratio was about 4.3, well below the design value of 7. Our model ignored drag, tip losses, and the finite hub, and these losses matter more at low Reynolds numbers. Peak power coefficient reached 0.152, roughly a quarter of the Betz limit of 0.593. Friction in the test setup and a slow upward drift in the measured wind speed (about 0.11 to 0.14 m/s per sweep) also affected the results. For future iterations, we would try an airfoil with gentler stall behavior, increase the root chord and twist, and collect finer data between 1000 and 1300 RPM.
 
 My Contribution
-I helped develop the blade design changes between our first and final designs, explained the experimental protocol, and analyzed and presented the power curves. [Edit this section to describe what you personally did.]
 
-**Technologies Used:** Autodesk Fusion, Microsoft Excel
+I helped develop the blade design changes between our first and final designs, explained the experimental protocol, and analyzed and presented the power curves.
+
+**Technologies Used:** Autodesk Fusion, Microsoft Excel, Ansys
