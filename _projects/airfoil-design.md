@@ -16,7 +16,7 @@ The blade also had to meet the following constraints: rotation below 2000 RPM, l
 
 *Hand sketch of the velocity and force geometry at the hub and at the blade tip:*
 
-![Sketch of flow angles and pitch at the hub and blade end](/assets/images/airfoil-design-process.jpg)
+![Sketch of flow angles and pitch at the hub and blade end]({{ site.baseurl }}/assets/images/airfoil-design-process.jpg)
 
 Our first design failed as a "drag machine." Its chord was too short, it ignored the torque needed to overcome friction, and the cut-off trailing edge created too much drag. For the final design we thinned the trailing edge, increased the pitch angle at the root, and increased the overall surface area of the blade.
 
